@@ -8,7 +8,6 @@ received by the client the server shall also maintain its own internal state,
 this state along with the data received from the client shall describe the
 actions which the server will take.
 
-
 ### Task
 
 All our servers will be quite simple in this repository their task will be as
@@ -32,3 +31,16 @@ one implemented in C without much external support of libraries. This will not
 be concurrent however it will help us establish a baseline. This server will not
 listen for any incoming connections until the current connection is dropped by
 the client.
+
+### Creating Clients
+
+- You can run the ```create-clients.py``` file to create sample clients with
+logging for testing the server the instructions for the same can be accessed with
+--help command
+
+### Credits
+- This project is a learning endeavour all files are in part if not fully
+sourced from:
+[Github: eliben/blog-code](https://github.com/eliben/code-for-blog)
+- The learning materials for this are found at:
+[The Green Place Blog](https://eli.thegreenplace.net/2017/concurrent-servers-part-1-introduction/)

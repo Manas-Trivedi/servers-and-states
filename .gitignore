@@ -1,0 +1,25 @@
+# Local compiled binaries
+sequential-server
+bin/
+build/
+
+# Object files
+*.o
+
+# Static/shared libs
+*.a
+*.so
+*.dylib
+
+# Common binary patterns
+*.out
+*.elf
+*.exe
+
+# Core dumps
+core
+
+# Editor/OS files
+.DS_Store
+.vscode/
+*.swp
